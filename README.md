@@ -1,16 +1,32 @@
-## Hi there 👋
+## ✦ MOULYA | Beyond the Ordinary
+> **"Curiosity.exe — Always Running"**
 
-<!--
-**Moulya-tech/Moulya-Tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Welcome to my corner of the digital universe.
 
-Here are some ideas to get you started:
+ **I'm Moulya — fascinated by the possibilities of technology, the intelligence behind machines, and the creativity behind every line of code.**
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+**Languages:** python • Java • C++ • C • JavaScript • HTML • CSS 
+
+**Scientific Computing:** Maxima · LaTeX
+
+**Tools & Environment:** Windows Command Line, Git & GitHub 
+
+### ⌘ Exploring
+- **Artificial Intelligence & Machine Learning**
+- **Computer Science & Algorithms**
+- **Software Development**
+- **Research & Emerging Technologies**
+
+### ⟡ My Philosophy
+Think deeply. Experiment fearlessly. Build meaningfully.
+
+### Current Status
+"Learning" → "Experimenting" → "Building" → "Evolving"
+
+### ✦ Beyond the Code
+Every project is an opportunity to ask better questions,
+discover new perspectives, and create something meaningful.
+---
+The best ideas begin with a question. ✦
